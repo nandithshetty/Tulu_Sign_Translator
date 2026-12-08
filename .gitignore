@@ -1,0 +1,27 @@
+# Virtual environments & Python cache
+venv/
+.venv/
+__pycache__/
+*.py[cod]
+*$py.class
+
+# Large dataset videos (~12.5 GB) and trained model pickles (~11.6 GB, >100 MB GitHub limit)
+dataset/
+models/*.pkl
+
+# Large derived landmark CSVs (>30 MB / >100 MB GitHub limit)
+processed/sign_landmarks.csv
+processed/greetings_landmarks.csv
+
+# Generated TTS audio cache and temporary folders
+audio/
+videos/
+scratch/
+
+# Backups and OS/editor files
+*.bak
+.DS_Store
+Thumbs.db
+
+# Paper manuscript and figures (kept local only)
+paper/

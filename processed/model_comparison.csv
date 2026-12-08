@@ -1,0 +1,3 @@
+Model,Accuracy_Percent,Training_Rows,Testing_Rows,Features,Classes
+Normalized Extra Trees,45.49,45697,11408,126,58
+Normalized Random Forest,45.46,45697,11408,126,58

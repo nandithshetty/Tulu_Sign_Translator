@@ -1,0 +1,37 @@
+actual,predicted,count
+63. Baby,59. Daughter,3
+48. Card,47. Gift,2
+67. Sister,66. Brother,2
+58. Son,63. Baby,2
+58. Son,59. Daughter,2
+70. Grandmother,60. Mother,2
+73. King,74. Queen,2
+77. Boy,73. King,1
+76. Neighbour,31. Kitchen,1
+74. Queen,73. King,1
+64. Man,60. Mother,1
+72. Wife,65. Woman,1
+77. Boy,78. Girl,1
+78. Girl,77. Boy,1
+78. Girl,80. Adult,1
+69. Grandfather,62. Parent,1
+79. Child,80. Adult,1
+65. Woman,67. Sister,1
+64. Man,65. Woman,1
+24. Table,46. Box,1
+61. Father,69. Grandfather,1
+31. Kitchen,32. Bathroom,1
+61. Father,62. Parent,1
+60. Mother,65. Woman,1
+59. Daughter,58. Son,1
+51. Good Morning,52. Good afternoon,1
+51. Good Morning,48. Hello,1
+50. Tool,36. Soap,1
+50. Alright,46. Box,1
+49. How are you,52. Good afternoon,1
+48. Hello,52. Good afternoon,1
+45. Bag,46. Box,1
+39. Key,31. Kitchen,1
+38. Page,37. Book,1
+33. Pencil,34. Pen,1
+82. Player,42. Paper,1
